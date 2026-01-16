@@ -1,0 +1,22 @@
+body, html{width: 100%;height: 100%;margin:0;font-family:"微软雅黑";}
+::-webkit-scrollbar{ /*滚动条整体样式*/
+    /*滚动条整体样式*/
+    width : 1vh;  /*高宽分别对应横竖滚动条的尺寸*/
+    height: .1vh;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(251, 196, 194, .3) rgba(251, 196, 194, .05);
+    scrollbar-track-color: rgba(251, 196, 194, .05);
+    -ms-scrollbar-track-color: rgba(251, 196, 194, .05);
+}
+::-webkit-scrollbar-thumb{ /*滚动条里面小方块*/
+    /*滚动条里面小方块*/
+    border-radius: 1vh;
+    box-shadow   : inset 0 0 .5vh rgba(0, 0, 0, 0.2);
+    background   : rgb(62, 111, 193,.2);
+}
+::-webkit-scrollbar-track{ /*滚动条里面轨道*/
+    /*滚动条里面轨道*/
+    box-shadow   : inset 0 0 .5vh rgba(0, 0, 0, 0.2);
+    border-radius: 1vh;
+    background   : rgba(255, 255, 255, 0.9);
+}
